@@ -1,0 +1,42 @@
+# Secrets and credentials — never commit these
+.env
+*.env
+*.env.*
+credentials*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+.kaggle/
+config.local
+*.local.json
+
+# Render outputs and media
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+# (keep this file itself; add explicit exceptions with ! if you
+#  intentionally want a sample asset tracked)
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+out/
+.tmp/
+tmp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
